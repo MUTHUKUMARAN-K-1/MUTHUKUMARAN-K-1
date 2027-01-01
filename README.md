@@ -53,6 +53,9 @@
 **More engineering work**
 
 - **TriGraphIQ · GraphRAG Inference:** Compared basic RAG and GraphRAG in a 40-question offline team benchmark. GraphRAG used 13,253 vs. 31,410 answer-generation tokens (**57.8% fewer**), with improved word-overlap F1. [Competition results](https://www.tigergraph.com/devhub/events/graphrag-inference-hackathon-2026).
+
+  <img width="100%" src="assets/graphrag-benchmark.gif" alt="Animated pixel art comparison: Basic RAG 31,410 tokens; GraphRAG 13,253 answer-generation tokens, 57.8% fewer across 40 offline benchmark questions.">
+
 - **HackerRank Orchestrate · Campaign analytics:** Built a Python/AI pipeline that validates evidence and computes budget allocations deterministically, using AI for qualitative judgments. Processed 500 competition cases with resumable checkpoints and local validation.
 - **Medico Review:** Synthetic medical-record review prototype with evidence-linked suggestions and human approval before export.
 
@@ -88,6 +91,8 @@ I worked on LoRRI’s analytics dashboard, turning questions into SQL and MongoD
 Selected as one of 100 Campus Leads. I co-organize hands-on workshops, AI application build sessions and student showcases, including research workflows with Codex.
 
 ## <img width="23" src="assets/achievements.png" alt=""> Highlights
+
+<img width="100%" src="assets/achievement-shelf.gif" alt="Animated pixel-art trophy shelf: HackerRank rank 67 of 4,448; TigerGraph Round 2 third place; OpenAI Campus Lead selection, one of 100.">
 
 - **Rank 67 / 4,448 (top 1.5%)** · HackerRank Orchestrate, Dec 2026 · 80.1/100
 - **3rd place, Round 2** · TigerGraph GraphRAG Inference 2026 · Team Masterminds
