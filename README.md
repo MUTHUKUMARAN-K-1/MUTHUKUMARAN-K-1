@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/portfolio-2027/hero-mobile.svg">
-  <img src="assets/portfolio-2027/hero.svg" width="100%" alt="Muthukumaran K — Data Engineering, Backend Systems, Applied AI and Cloud. B.E. CSE 2028, CIT Chennai.">
+  <source media="(max-width: 600px)" srcset="assets/pixel-2027/hero-mobile.svg">
+  <img src="assets/pixel-2027/hero.svg" width="100%" alt="Muthukumaran K — Data Engineering, Backend Systems, Applied AI and Cloud. B.E. CSE 2028, CIT Chennai.">
 </picture>
 
 <div align="center">
@@ -15,14 +15,14 @@ I build data pipelines, retrieval systems and applications that turn complex dat
 
 </div>
 
-## 01 / Impact
+## 01 / Achievement log
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/portfolio-2027/impact-mobile.svg">
-  <img src="assets/portfolio-2027/impact.svg" width="100%" alt="Rank 67 of 4,448 in HackerRank Orchestrate; 57.8% fewer answer-generation tokens in a GraphRAG benchmark; selected as one of 100 OpenAI Campus Leads; 2nd prize at the LoRRI AI Hackathon.">
+  <source media="(max-width: 600px)" srcset="assets/pixel-2027/impact-mobile.svg">
+  <img src="assets/pixel-2027/impact.svg" width="100%" alt="Rank 67 of 4,448 in HackerRank Orchestrate; 57.8% fewer answer-generation tokens in a GraphRAG benchmark; selected as one of 100 OpenAI Campus Leads; 2nd prize at the LoRRI AI Hackathon.">
 </picture>
 
-## 02 / Experience & community
+## 02 / Career & community
 
 | Role | What I work on |
 | :--- | :--- |
@@ -30,7 +30,7 @@ I build data pipelines, retrieval systems and applications that turn complex dat
 | **LogisticsNow · Intern**<br>2026 | Contributed to LoRRI's natural-language analytics dashboard: SQL and MongoDB query execution, read-only validation, date guardrails, caching and Excel exports. |
 | **OpenAI Student Collective · Campus Lead, CIT**<br>2026 – present | Selected as one of 100 Campus Leads. Co-organize hands-on workshops, AI application build sessions and student project showcases. |
 
-## 03 / Featured engineering work
+## 03 / Build log
 
 ### TriGraphIQ · GraphRAG inference research
 
@@ -38,7 +38,7 @@ I build data pipelines, retrieval systems and applications that turn complex dat
 
 Our team compared conventional retrieval and graph-based retrieval on a shared benchmark. The graph approach reduced answer-generation tokens while improving word-overlap F1 in the July 2026 experiment.
 
-<img src="assets/portfolio-2027/graphrag-benchmark.svg" width="100%" alt="Basic RAG: 31,410 answer-generation tokens. GraphRAG: 13,253. 57.8% reduction over 40 benchmark questions.">
+<img src="assets/pixel-2027/graphrag-benchmark.svg" width="100%" alt="Basic RAG: 31,410 answer-generation tokens. GraphRAG: 13,253. 57.8% reduction over 40 benchmark questions.">
 
 *Scope: 40-question offline team benchmark; answer-generation tokens only, not total pipeline usage or production savings. Word-overlap F1: 0.4795 → 0.8714. Quality, retrieval latency and total system cost need separate evaluation.*
 
@@ -50,7 +50,7 @@ Our team compared conventional retrieval and graph-based retrieval on a shared b
 
 I built a hybrid Python/AI workflow for campaign evidence, budget allocation and creative analysis. Deterministic code handled arithmetic and constraints; the model handled qualitative judgments. The offline pipeline processed 500 cases with resumable checkpoints and independent local checks.
 
-<img src="assets/portfolio-2027/evidence-pipeline.svg" width="100%" alt="Evidence processing: ingest source records, validate rules, apply qualitative model judgment and verify decisions with deterministic code.">
+<img src="assets/pixel-2027/evidence-pipeline.svg" width="100%" alt="Evidence processing: ingest source records, validate rules, apply qualitative model judgment and verify decisions with deterministic code.">
 
 *Competition evaluation, not evidence of live advertising performance. Submission source and contest data are not published here.*
 
@@ -141,7 +141,7 @@ I submitted an AI-generated Lean 4 formalization of [Erez Sheiner's three-row Ch
 
 ---
 
-## 07 / Keep building
+## 07 / Continue playing
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MUTHUKUMARAN-K-1/MUTHUKUMARAN-K-1/output/github-contribution-grid-snake-dark.svg">
@@ -159,7 +159,7 @@ I submitted an AI-generated Lean 4 formalization of [Erez Sheiner's three-row Ch
 
 <div align="center">
 
-**Learn continuously. Build with evidence. Make complex systems easier to use.**
+**Made in Chennai. Always building, learning and debugging.**
 
 [LinkedIn](https://linkedin.com/in/muthu-k-) · [LeetCode](https://leetcode.com/u/muthukumaran_k/) · [Email](mailto:muthukumaran.42510@gmail.com)
 
