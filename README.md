@@ -4,6 +4,11 @@
 </picture>
 
 <p align="center">
+  <strong>Data Engineering · Backend · Applied AI · Cloud</strong><br>
+  Intern @ C1X · OpenAI Student Collective Campus Lead
+</p>
+
+<p align="center">
   <img src="assets/ready.png" width="16" alt=""> <strong>Open to 2027 internships</strong> · B.E. Computer Science · Chennai Institute of Technology · 2028
 </p>
 
@@ -26,12 +31,12 @@
     </td>
   </tr>
   <tr>
-    <td width="30%"><a href="https://github.com/MUTHUKUMARAN-K-1/FairRelay"><picture><source media="(max-width: 600px)" srcset="assets/fairrelay-compact.gif"><img width="100%" src="assets/fairrelay.gif" alt="A delivery truck following a route at sunset"></picture></a></td>
+    <td width="30%"><a href="https://github.com/MudharsonPrabhu/Fair-Relay"><picture><source media="(max-width: 600px)" srcset="assets/fairrelay-compact.gif"><img width="100%" src="assets/fairrelay.gif" alt="A delivery truck following a route at sunset"></picture></a></td>
     <td>
-      <strong><a href="https://github.com/MUTHUKUMARAN-K-1/FairRelay">FairRelay</a></strong><br>
+      <strong><a href="https://github.com/MudharsonPrabhu/Fair-Relay">FairRelay</a></strong> · Team project<br>
       Group shipments by route, capacity and delivery window. Check how evenly drivers share the work.<br>
       <code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>OR-Tools</code><br>
-      <a href="https://github.com/MUTHUKUMARAN-K-1/FairRelay#5-agent-consolidation-pipeline">Consolidation pipeline</a>
+      <a href="https://github.com/MudharsonPrabhu/Fair-Relay#5-agent-consolidation-pipeline">Consolidation pipeline</a>
     </td>
   </tr>
   <tr>
@@ -44,6 +49,12 @@
     </td>
   </tr>
 </table>
+
+**More engineering work**
+
+- **TriGraphIQ · GraphRAG Inference:** Compared basic RAG and GraphRAG in a 40-question offline team benchmark. GraphRAG used 13,253 vs. 31,410 answer-generation tokens (**57.8% fewer**), with improved word-overlap F1. [Competition results](https://www.tigergraph.com/devhub/events/graphrag-inference-hackathon-2026).
+- **HackerRank Orchestrate · Campaign analytics:** Built a Python/AI pipeline that validates evidence and computes budget allocations deterministically, using AI for qualitative judgments. Processed 500 competition cases with resumable checkpoints and local validation.
+- **Medico Review:** Synthetic medical-record review prototype with evidence-linked suggestions and human approval before export.
 
 ## <img width="23" src="assets/opensource.png" alt=""> Open source
 
@@ -67,15 +78,19 @@ I submitted an AI-assisted Lean 4 formalization of [Erez Sheiner’s proof](http
 
 ## <img width="23" src="assets/work.png" alt=""> Experience & community
 
+**C1X · Intern, Dec 2026 – present**<br>
+Working on data engineering and applied AI research.
+
 **LogisticsNow · Intern, 2026**<br>
 I worked on LoRRI’s analytics dashboard, turning questions into SQL and MongoDB queries. I added read-only checks, date limits and caching, and helped users export results to Excel.
 
 **OpenAI Student Collective · Campus Lead, CIT**<br>
-I run hands-on workshops on building AI agents and apps, including research workflows with Codex.
+Selected as one of 100 Campus Leads. I co-organize hands-on workshops, AI application build sessions and student showcases, including research workflows with Codex.
 
 ## <img width="23" src="assets/achievements.png" alt=""> Highlights
 
-- **Winner** · TigerGraph GraphRAG Inference 2026
+- **Rank 67 / 4,448 (top 1.5%)** · HackerRank Orchestrate, Dec 2026 · 80.1/100
+- **3rd place, Round 2** · TigerGraph GraphRAG Inference 2026 · Team Masterminds
 - **Winner** · Synthesis on Devfolio
 - **1st prize** · MLH Prompt Train Party
 - **2nd prize** · LogisticsNow LoRRI AI Hackathon 2026
@@ -85,14 +100,18 @@ I run hands-on workshops on building AI agents and apps, including research work
 
 | Area | Tools |
 | --- | --- |
-| Languages | Python, TypeScript, JavaScript, SQL |
+| Languages | Python, C++, SQL, TypeScript, JavaScript |
 | Frontend | React, Next.js, Tailwind CSS |
-| Backend & data | FastAPI, Node.js, PostgreSQL, MongoDB, DynamoDB |
-| Applied AI | LangChain, LangGraph, Amazon Bedrock, retrieval-augmented generation |
-| Delivery | AWS, Docker, GitHub Actions |
+| Backend & data | FastAPI, Node.js, PostgreSQL, MongoDB, DynamoDB, SQLite, TigerGraph |
+| Data engineering & systems | Data pipelines, SQL queries, validation, testing, concurrency fundamentals |
+| Applied AI | LangChain, LangGraph, Amazon Bedrock, RAG, GraphRAG, LLM evaluation |
+| Delivery | AWS, Azure fundamentals, OCI fundamentals, Docker, GitHub Actions |
 
+- AWS Certified Cloud Practitioner · CLF-C02 · 2026
 - AWS Certified AI Practitioner · AIF-C01 · 2026
 - Microsoft Certified Azure AI Fundamentals · AI-900
+- Oracle Cloud Infrastructure Foundations Associate · 2026
+- Oracle Agentic AI Foundations Associate · 2026
 - Google Cloud Generative AI Virtual Internship · Cohort 12 · April–June 2025
 
 </details>
