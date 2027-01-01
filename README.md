@@ -54,7 +54,7 @@
 
 - **TriGraphIQ · GraphRAG Inference:** Compared basic RAG and GraphRAG in a 40-question offline team benchmark. GraphRAG used 13,253 vs. 31,410 answer-generation tokens (**57.8% fewer**), with improved word-overlap F1. [Competition results](https://www.tigergraph.com/devhub/events/graphrag-inference-hackathon-2026).
 
-  <img width="100%" src="assets/graphrag-benchmark.gif" alt="Animated pixel art comparison: Basic RAG 31,410 tokens; GraphRAG 13,253 answer-generation tokens, 57.8% fewer across 40 offline benchmark questions.">
+  <img width="550" src="assets/graphrag-benchmark.gif" alt="Animated pixel art comparison: Basic RAG 31,410 tokens; GraphRAG 13,253 answer-generation tokens, 57.8% fewer across 40 offline benchmark questions.">
 
 - **HackerRank Orchestrate · Campaign analytics:** Built a Python/AI pipeline that validates evidence and computes budget allocations deterministically, using AI for qualitative judgments. Processed 500 competition cases with resumable checkpoints and local validation.
 - **Medico Review:** Synthetic medical-record review prototype with evidence-linked suggestions and human approval before export.
